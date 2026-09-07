@@ -36,4 +36,16 @@ p {
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 ```
 ## Width and Height
+* The width property specifies the width of an element. If you do not specify a width, then the default is set to auto. This lets the browser determine the element's width based on its content, parent, and display type. For a div element, width: auto makes it expand to fill the full width of its parent container.
+* The height property specifies the height of an element. Similarly, the height is auto by default, which means it will adjust to the content inside.
+```css
+  .box {
+      width: 50px;
+      min-width: 100px;
+      height: 50px;
+      min-height: 100px;
+      background-color: lightcoral;
+    }
+```
+
  
