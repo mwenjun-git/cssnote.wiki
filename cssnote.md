@@ -48,5 +48,12 @@ p {
     }
 ```
 * CSS prioritizes min-width and min-height over width and height. max-width and max-height restrict dimensions if values exceed their limits.
+## Next-Sibling Combinator
 
+* The next-sibling combinator (+) in CSS selects an element that immediately follows a specified sibling element.
+```css
+img + figcaption {
+  border: 4px solid black;
+}
+```
  
