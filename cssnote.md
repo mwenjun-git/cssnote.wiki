@@ -47,5 +47,6 @@ p {
       background-color: lightcoral;
     }
 ```
+* CSS prioritizes min-width and min-height over width and height. max-width and max-height restrict dimensions if values exceed their limits.
 
  
