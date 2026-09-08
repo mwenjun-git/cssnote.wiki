@@ -56,4 +56,23 @@ img + figcaption {
   border: 4px solid black;
 }
 ```
+```css                                               
+<div class="container">                              
+  color: blue;                                       
+}
+  <p>First</p>
+  <div>
+    <p>Second</p>
+  </div>
+  <div>
+    <p>Third</p>
+  </div>
+</div>
+```
+
+```css                                               
+.container > p {
+  color: blue;
+}
+```
  
