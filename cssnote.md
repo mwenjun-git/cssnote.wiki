@@ -75,4 +75,26 @@ img + figcaption {
   color: blue;
 }
 ```
+* Subsequent-Sibling Combinator
+
+If you want to style all of the paragraph elements that come after the h2 element, then you can use the subsequent-sibling combinator like this:
+
+```css                                               
+<link rel="stylesheet" href="styles.css">
+
+<div class="container">
+  <h2>Subheading</h2>
+  <p>First paragraph.</p>
+  <p>Second paragraph.</p>
+  <p>Third paragraph.</p>
+  <p>Another paragraph element</p>
+</div>
+```
+```css                                               
+h2 ~ p {
+  color: green;
+}
+```
+
+
  
