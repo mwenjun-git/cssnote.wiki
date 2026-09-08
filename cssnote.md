@@ -48,14 +48,25 @@ p {
     }
 ```
 * CSS prioritizes min-width and min-height over width and height. max-width and max-height restrict dimensions if values exceed their limits.
-## Next-Sibling Combinator
 
-* The next-sibling combinator (+) in CSS selects an element that immediately follows a specified sibling element.
+## CSS Combinators
+1. Descendant Combinator
+A descendant combinator is used to target elements matched by the second selector if they are nested within an ancestor element that matches the first selector. An ancestor can be a parent, grandparent, or any ancestor further up the document tree.
+
 ```css
-img + figcaption {
-  border: 4px solid black;
+<figure>
+  <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg" alt="Relaxing Cat">
+  <figcaption>A relaxing cat with a border</figcaption>
+</figure>
+```
+```css
+figure img {
+  border: 4px solid red;
 }
 ```
+2. Child Combinator
+The child combinator (>) in CSS is used to select elements that are direct children of a specified parent element.
+
 ```css                                               
 <div class="container">                              
   color: blue;                                       
@@ -69,14 +80,20 @@ img + figcaption {
   </div>
 </div>
 ```
-
 ```css                                               
 .container > p {
   color: blue;
 }
 ```
-* Subsequent-Sibling Combinator
-
+3. Next-Sibling Combinator
+ The next-sibling combinator (+) in CSS selects an element that immediately follows a specified sibling element. This combinator is useful when you want to apply styles to an element that directly follows another element, allowing for targeted styling based on the element's position relative to its siblings.
+```css
+img + figcaption {
+  border: 4px solid black;
+}
+```
+4. Subsequent-Sibling Combinator
+The subsequent-sibling combinator (~) in CSS selects all siblings of a specified element that come after it.
 If you want to style all of the paragraph elements that come after the h2 element, then you can use the subsequent-sibling combinator like this:
 
 ```css                                               
